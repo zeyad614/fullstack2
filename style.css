@@ -1,0 +1,73 @@
+body{
+    background-color: rgb(19, 19, 19);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.hedder{
+    color: rgb(255, 255, 255);
+    text-align: center;
+    background-color:rgb(36, 37, 37);
+    border-radius: 20px;
+    height: 50px;
+    width:auto;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    align-items: center;
+    padding: 8px;
+}
+.hedder-2{
+    color: rgb(255, 255, 255);
+    text-align: center;
+    border-radius: 20px;
+    height: 50px;
+    width:auto;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    align-items: center;
+}
+.container{
+    background-color: black;
+    border-radius: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    width: 95%;
+    height: auto;
+    padding-bottom: 20px;
+    text-align: center;
+}
+.label{
+    color: white;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+    font-size: 30px;
+}
+.textbox{
+    border-radius: 20px;
+    background-color: rgb(26, 26, 26);
+    height: 25px;
+    margin-right: 5px;
+    outline: none;
+    border: none;
+    color: #ffffff;
+    padding-left: 9px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 15px;
+}
+.subbtn{
+    font-size: 22px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    height: 40px;
+    border-radius: 20px;
+    padding-left: 6px;
+    padding-right: 6px;
+    background-color: rgb(48, 103, 193);
+    color: rgb(232, 255, 255);
+    outline: none;
+    border: none;
+    transition: 0.2s ease;
+    margin-top: 15px;
+}
+.subbtn:active{
+    background-color: rgb(220, 223, 228);
+    color: rgb(3, 3, 3);
+}
